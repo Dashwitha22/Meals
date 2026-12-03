@@ -1,7 +1,6 @@
 # Meals App – React Native
 
-A mobile application built using React Native and Expo as part of Maximilian Schwarzmüller's React Native Udemy course.
-
+A mobile application built using React Native and Expo.
 The Meals App allows users to explore different food categories, browse meals, view detailed recipes, and mark their favorite meals.
 
 # Features
