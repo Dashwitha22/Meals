@@ -1,4 +1,4 @@
-#Meals App – React Native
+# Meals App – React Native
 
 A mobile application built using React Native and Expo as part of Maximilian Schwarzmüller's React Native Udemy course.
 
